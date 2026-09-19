@@ -1,4 +1,4 @@
-##Date: 2026-Sep-19 - fork from v0.6.0.
+## Date: 2026-Sep-19 - fork from v0.6.0.
 - Implement Slack allow list can interact members allow list.
 
 ### CHANGELOGS
