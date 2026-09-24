@@ -2,6 +2,10 @@ Trang tổng hợp mọi release change của patch multi-slack-members, mới n
 cùng. Mỗi dòng trỏ tới tài liệu release đầy đủ. Wiki page cha:
 `Patch-for-multi-slack-members`.
 
+Nhánh `feature/slack-allowlist` được checkout từ `kirodotdev/KiroCrew:v0.6.0`;
+mọi changelog dưới đây là patch nằm trên tag đó. Diff đầy đủ:
+[`v0.6.0...ngoctp27:feature/slack-allowlist`](https://github.com/kirodotdev/KiroCrew/compare/v0.6.0...ngoctp27:KiroCrew:feature/slack-allowlist?expand=1).
+
 > Quy ước: thêm một hàng vào bảng dưới **mỗi khi** tạo một changelog mới (skill
 > `release-changelog-wiki` tự làm việc này). Newest-first. Cột **Thay** ghi khi
 > một release đảo/thay một release trước.
