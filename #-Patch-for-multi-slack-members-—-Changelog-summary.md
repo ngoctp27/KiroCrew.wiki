@@ -10,8 +10,8 @@ cùng. Mỗi dòng trỏ tới tài liệu release đầy đủ. Wiki page cha:
 
 | Ngày | Release | Loại | Range | Trạng thái | Thay |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-09-24 | [Disable tool approval cho normal user (owner/co-admin only)](./2026-09-24-disable-tool-approval-normal-user.md) | Behavior / security | `66067a58c` → `c22e75502` (5) | Hiện hành | Supersedes 2026-09-23 |
-| 2026-09-23 | [Enable tool approval cho roster member (linked path)](./2026-09-23-enable-tool-approval-linked-member.md) | Feature / behavior | `e5fa1dad0` → `8718705ee` (11) | ⚠️ Bị đảo một phần | Superseded bởi 2026-09-24 |
+| 2026-09-24 | [Disable tool approval cho normal user (owner/co-admin only)](./Release-2029‐09‐24-disable‐tool‐approval‐linked‐member) | Behavior / security | `66067a58c` → `c22e75502` (5) | Hiện hành | Supersedes 2026-09-23 |
+| 2026-09-23 | [Enable tool approval cho roster member (linked path)](./Release-2029‐09‐23-enable‐tool‐approval‐linked‐member) | Feature / behavior | `e5fa1dad0` → `8718705ee` (11) | ⚠️ Bị đảo một phần | Superseded bởi 2026-09-24 |
 
 ## Dòng thời gian quyền tool approval (Slack gateway)
 
